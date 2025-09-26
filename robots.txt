@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://navonk.github.io/cards-site/sitemap.xml
